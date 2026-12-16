@@ -1,0 +1,10 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "huihui.moc3",
+		"Textures": [
+			"huihui.1024/texture_00.png"
+		],
+		"DisplayInfo": "huihui.cdi3.json"
+	}
+}

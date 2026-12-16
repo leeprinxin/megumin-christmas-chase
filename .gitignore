@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+artifacts/
+dist/
+/*.png
+/*.jpeg
+/*.jpg
+/*.mp3
+/角色設定圖/

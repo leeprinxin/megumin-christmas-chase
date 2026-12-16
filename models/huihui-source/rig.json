@@ -1,0 +1,147 @@
+{
+  "format": "huihui-skeletal-source-v2",
+  "texture": "../../assets/huihui-empty.png",
+  "size": [
+    720,
+    772
+  ],
+  "mesh": {
+    "columns": 14,
+    "rows": 20,
+    "skinning": "linear-blend"
+  },
+  "bones": [
+    {
+      "name": "body",
+      "parent": null,
+      "pivot": [
+        310,
+        590
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "body",
+      "pivot": [
+        448,
+        376
+      ]
+    },
+    {
+      "name": "antlers",
+      "parent": "head",
+      "pivot": [
+        500,
+        175
+      ]
+    },
+    {
+      "name": "frontArm",
+      "parent": "body",
+      "pivot": [
+        398,
+        452
+      ]
+    },
+    {
+      "name": "hindLeg",
+      "parent": "body",
+      "pivot": [
+        228,
+        530
+      ]
+    },
+    {
+      "name": "tail",
+      "parent": "body",
+      "pivot": [
+        171,
+        421
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "id": "ParamAngleX",
+      "min": -30,
+      "default": 0,
+      "max": 30,
+      "parts": [
+        "Head",
+        "EyeLeft",
+        "EyeRight"
+      ]
+    },
+    {
+      "id": "ParamAngleZ",
+      "min": -30,
+      "default": 0,
+      "max": 30,
+      "parts": [
+        "Head",
+        "AntlerLeft",
+        "AntlerRight"
+      ]
+    },
+    {
+      "id": "ParamBodyAngleX",
+      "min": -10,
+      "default": 0,
+      "max": 10,
+      "parts": [
+        "Body",
+        "FrontArm",
+        "HindLeg"
+      ]
+    },
+    {
+      "id": "ParamBreath",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "parts": [
+        "Body"
+      ]
+    },
+    {
+      "id": "ParamEyeLOpen",
+      "min": 0,
+      "default": 1,
+      "max": 1,
+      "parts": [
+        "EyeLeft",
+        "EyeLeftClosed"
+      ]
+    },
+    {
+      "id": "ParamEyeROpen",
+      "min": 0,
+      "default": 1,
+      "max": 1,
+      "parts": [
+        "EyeRight",
+        "EyeRightClosed"
+      ]
+    },
+    {
+      "id": "ParamTail",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "parts": [
+        "Tail"
+      ]
+    },
+    {
+      "id": "ParamPull",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "parts": [
+        "Body",
+        "FrontArm"
+      ]
+    }
+  ],
+  "notes": "Cubism 5.3 匯入用來源 PSD（無硬烤禮物、圖層由下至上排序、眼底與關節已補色）。匯出 .moc3 時建議選 SDK 4.2 相容。"
+}

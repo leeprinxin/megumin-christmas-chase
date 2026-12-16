@@ -1,0 +1,12 @@
+{
+  "name": "huihui-christmas-chase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "node -e \"import('node:fs').then(fs=>{fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist',{recursive:true});for(const p of ['index.html','src','assets','models'])fs.cpSync(p,'dist/'+p,{recursive:true});})\"",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

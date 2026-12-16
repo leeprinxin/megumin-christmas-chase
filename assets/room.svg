@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="800" viewBox="0 0 450 800">
+<defs>
+  <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f5e5c8"/><stop offset="1" stop-color="#dcc5a0"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#bf9061"/><stop offset="1" stop-color="#e3bd83"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#284b58"/><stop offset="1" stop-color="#5a7984"/></linearGradient>
+  <linearGradient id="pine" x2="1" y2=".3"><stop stop-color="#255a44"/><stop offset=".6" stop-color="#3f7052"/><stop offset="1" stop-color="#244d3a"/></linearGradient>
+  <radialGradient id="fireglow"><stop stop-color="#f9b84c" stop-opacity=".75"/><stop offset="1" stop-color="#eeb95d" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bulb"><stop stop-color="#fff9cf"/><stop offset=".35" stop-color="#ffe7a0" stop-opacity=".8"/><stop offset="1" stop-color="#ffd477" stop-opacity="0"/></radialGradient>
+  <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse"><path d="m12 3 1 3 3 1-3 1-1 3-1-3-3-1 3-1Z" fill="#b9a483" opacity=".15"/></pattern>
+  <pattern id="bricks" width="44" height="22" patternUnits="userSpaceOnUse"><rect width="44" height="22" fill="#bd9c7b"/><path d="M0 0h44M0 22h44M22 0v11M0 11h44M0 11v11M44 11v11" stroke="#dbbda0" stroke-width="2"/></pattern>
+  <pattern id="rug" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 2h10M0 7h10" stroke="#c9b48b" stroke-opacity=".13"/></pattern>
+  <g id="gift"><rect x="0" y="10" width="44" height="34" rx="2" fill="currentColor" stroke="#70563e" stroke-width="1"/><rect x="-3" y="6" width="50" height="10" rx="2" fill="currentColor" stroke="#70563e" stroke-width="1"/><path d="M20 7v37" stroke="#e7c57f" stroke-width="8"/><path d="M22 7C-1 8 7-11 22 7Zm0 0C45 8 37-11 22 7Z" fill="#e8cc8c" stroke="#ae8246" stroke-width="1.5"/><path d="m22 7-8 15m8-15 10 14" stroke="#e8cc8c" stroke-width="5"/></g>
+  <g id="bauble"><circle r="7" fill="currentColor" stroke="#684b35" stroke-width=".7"/><circle cx="-2" cy="-2" r="2" fill="#fff1d5" opacity=".5"/><path d="M-2-8h4v3h-4Z" fill="#b89a52"/></g>
+  <g id="star"><path d="m0-15 4.5 10 11 1-8 8 2 11L0 10l-10 5 2-11-8-8 11-1Z" fill="#e4bf66" stroke="#a78445" stroke-width="1.5"/><path d="M0-11v19l-6 4 2-9-8-6 9-1Z" fill="#f8dc92"/></g>
+</defs>
+<rect width="450" height="800" fill="#f8efdc"/>
+<rect y="180" width="450" height="370" fill="url(#wall)"/>
+<rect y="180" width="450" height="370" fill="url(#paper)"/>
+<path d="M0 469h450v29H0z" fill="#ab8462"/><path d="M0 470h450M0 491h450" stroke="#e4c49b" stroke-width="4"/>
+<path d="M0 495h450v190H0Z" fill="url(#floor)"/>
+<g stroke="#9e714b" opacity=".45" stroke-width="1.3"><path d="M0 530h450M0 579h450M0 644h450M47 495-45 680M129 495l-25 185M217 495l10 185M307 495l66 185M392 495l110 185M0 554h59m106 0h57m112 0h77M52 609h72m117 0h70"/></g>
+<!-- Tall snowy window with wooden mullions and linen curtains. -->
+<g transform="translate(277 264)"><rect x="-9" y="-9" width="147" height="185" rx="3" fill="#9b7450"/><rect x="-4" y="-4" width="137" height="175" fill="#e7caa1"/><rect width="129" height="165" fill="url(#glass)"/>
+<circle cx="98" cy="27" r="17" fill="#f5e9bf" opacity=".9"/><path d="M0 142q35-25 66 1t63-8v30H0Z" fill="#c4d6d0"/><path d="m13 146 15-41 16 41Zm64 4 18-51 18 51Z" fill="#8baaaa"/>
+<g fill="#f3f5db" opacity=".8"><circle cx="15" cy="25" r="1.7"/><circle cx="51" cy="15" r="1.5"/><circle cx="69" cy="48" r="2"/><circle cx="24" cy="82" r="2.2"/><circle cx="111" cy="75" r="1.5"/><circle cx="48" cy="121" r="1.5"/><circle cx="88" cy="111" r="1.5"/><circle cx="10" cy="125" r="1"/></g>
+<path d="M64 0v165M0 79h129" stroke="#af875b" stroke-width="7"/><path d="M62 0v165M0 77h129" stroke="#f5dbae" stroke-width="2"/><path d="M-13 170h155v8H-13Z" fill="#c79d6e" stroke="#9f744e"/>
+<path d="M-17-12h27C3 48 4 86-7 107l-2 61h-15Z" fill="#a95141" stroke="#874634"/><path d="M-9-8C-13 45-8 67-15 95M1-8C-1 45 2 61-6 85" fill="none" stroke="#ca7b61" stroke-width="3"/><path d="m-22 100 21 7-3 8-18-6Z" fill="#d5ae62"/>
+<path d="M120-12h27l8 180h-16l-3-61C123 67 129 28 120-12Z" fill="#a95141" stroke="#874634"/><path d="m138 100 17-3v10l-17 3Z" fill="#d5ae62"/>
+</g>
+<!-- Hearth, logs, stockings and a tiny candle. -->
+<g transform="translate(13 366)"><path d="M0 0h166v133H0Z" fill="url(#bricks)" stroke="#a78362"/><path d="M36 129V60a48 48 0 0 1 96 0v69Z" fill="#674734" stroke="#d4b592" stroke-width="9"/><path d="M45 126V66a39 39 0 0 1 78 0v60Z" fill="#41372b"/>
+<ellipse cx="83" cy="103" rx="75" ry="69" fill="url(#fireglow)"/>
+<path d="m56 121 55-12m-51-4 49 21" stroke="#63432b" stroke-width="10" stroke-linecap="round"/>
+<path d="M62 115c-12-16 7-25 2-39 17 9 11 19 19 18 5-11-1-21 11-35-2 22 18 28 16 45-1 17-30 27-48 11Z" fill="#e79538"/><path d="M75 116c-12-12 6-19 7-30 3 15 9 11 12 5 9 23-3 33-19 25Z" fill="#f9d576"/><path d="M82 117q-6-11 5-19 10 15 1 21Z" fill="#fff0ae"/>
+<path d="M-8-8h182v12H-8Z" fill="#e7c9a2" stroke="#a27c58" stroke-width="2"/><path d="M-3 4h171v7H-3Z" fill="#cba67c"/><path d="M-4 128h177v10H-4Z" fill="#d7b68c" stroke="#a27c58"/>
+<path d="M-4-8q29 20 61 1t59 1 53-2" fill="none" stroke="#42684a" stroke-width="13"/><path d="M0-10q29 20 61 1t59 1 45-2" fill="none" stroke="#6b8955" stroke-width="4" stroke-dasharray="5 5"/>
+<g fill="#b84c3d"><circle cx="25" cy="0" r="4"/><circle cx="77" cy="-7" r="4"/><circle cx="130" cy="0" r="4"/></g>
+<path d="m26 8 19 2-3 28 10 6q5 10-7 13L23 43Z" fill="#b75442" stroke="#874832"/><path d="m25 6 22 3-1 9-22-3Z" fill="#eee0bf"/>
+<path d="m118 8 18-1 4 29 9 3q8 9-3 14l-23-9Z" fill="#708365" stroke="#5a684b"/><path d="m116 6 22-2 1 10-22 2Z" fill="#eee0bf"/>
+<path d="M16-13v-27h9v27" fill="#edcf8b" stroke="#c4a168"/><path d="M20-42c-5-6 3-9 1-13 7 7 5 10-1 13Z" fill="#e4ad4d"/><circle cx="20" cy="-48" r="15" fill="url(#bulb)"/>
+</g>
+<!-- Wreath -->
+<g transform="translate(99 314)"><circle r="26" fill="none" stroke="#51714b" stroke-width="14"/><circle r="26" fill="none" stroke="#7f925b" stroke-width="6" stroke-dasharray="4 5"/><g fill="#b84c3d"><circle cx="-18" cy="-17" r="4"/><circle cx="21" cy="-13" r="3.5"/><circle cx="-23" cy="10" r="4"/><circle cx="12" cy="22" r="4"/></g><path d="M0-26q-24-18-22-2 3 10 22 2 21 10 22-2 2-16-22 2Z" fill="#a8493c" stroke="#853c31"/><path d="m-3-25-8 19 9-4 3-12 7 15 7 2-10-21" fill="#b95542"/></g>
+<!-- Framed family print -->
+<g transform="translate(203 324) rotate(-4)"><rect x="-19" y="-28" width="38" height="48" fill="#9d7954"/><rect x="-15" y="-24" width="30" height="40" fill="#f2dec0"/><rect x="-11" y="-20" width="22" height="29" fill="#b3baa0"/><path d="m-9 7 12-21 8 21Z" fill="#788b6a"/><circle cx="-5" cy="-13" r="4" fill="#efe1b6"/></g>
+<!-- Christmas tree -->
+<g transform="translate(365 341)"><ellipse cy="190" rx="73" ry="14" fill="#694f3130"/><path d="M-11 148h22v42h-22Z" fill="#866343"/><path d="M-23 176h47l-5 22h-37Z" fill="#b6905b" stroke="#8b6d45"/><path d="M-21 181h43m-41 7h39" stroke="#d1ab70" stroke-width="2"/>
+<path d="M0 0C-12 26-22 39-32 47l15-2c-15 24-24 30-38 43l19-3c-19 29-25 35-43 49l24-4c-11 23-24 35-34 41 29 16 50 11 63 9 14 12 28 7 35 0 24 10 50 4 70-9-16-14-28-26-36-41l22 4c-18-15-31-29-40-49l20 3C30 70 21 59 16 45l17 2C17 28 9 13 0 0Z" fill="url(#pine)" stroke="#30553c" stroke-width="1.5"/>
+<g fill="none" stroke="#8d9e62" stroke-width="2" opacity=".6"><path d="M-29 46q29 18 60 0M-49 87q48 23 100 0M-71 132q69 26 140 0M-85 170q85 27 163 0"/></g>
+<path d="M-18 38q23 21 48 15M-38 76q35 36 80 27M-59 121q57 42 119 27M-78 164q36 22 83 24" fill="none" stroke="#d2b66a" stroke-width="4"/>
+<g fill="#ffe4a0"><circle cx="-10" cy="43" r="2.3"/><circle cx="15" cy="54" r="2.3"/><circle cx="-27" cy="86" r="2.3"/><circle cx="1" cy="103" r="2.3"/><circle cx="31" cy="105" r="2.3"/><circle cx="-49" cy="129" r="2.3"/><circle cx="-17" cy="143" r="2.3"/><circle cx="20" cy="151" r="2.3"/><circle cx="50" cy="149" r="2.3"/><circle cx="-64" cy="173" r="2.3"/><circle cx="-28" cy="185" r="2.3"/></g>
+<g fill="url(#bulb)"><circle cx="-10" cy="43" r="13"/><circle cx="1" cy="103" r="13"/><circle cx="-49" cy="129" r="13"/><circle cx="50" cy="149" r="13"/><circle cx="-28" cy="185" r="13"/></g>
+<use href="#bauble" x="-8" y="70" color="#b34c3b"/><use href="#bauble" x="21" y="82" color="#d3af60"/><use href="#bauble" x="-33" y="115" color="#c79b4d"/><use href="#bauble" x="31" y="128" color="#b14e3b"/><use href="#bauble" x="-9" y="134" color="#839b9a"/><use href="#bauble" x="-56" y="157" color="#a94436"/><use href="#bauble" x="2" y="173" color="#c15d43"/><use href="#bauble" x="59" y="170" color="#6e9492"/>
+<use href="#star" y="-4"/><circle cy="-4" r="27" fill="url(#bulb)"/>
+</g>
+<!-- Braided oval rug and parcels -->
+<ellipse cx="213" cy="567" rx="196" ry="55" fill="#96774c" opacity=".17"/><ellipse cx="213" cy="560" rx="195" ry="54" fill="#f4e5c5" stroke="#c9ac7a" stroke-width="2"/><ellipse cx="213" cy="560" rx="181" ry="44" fill="none" stroke="#d5bd92" stroke-width="2"/><ellipse cx="213" cy="560" rx="174" ry="40" fill="url(#rug)" stroke="#d5bd92" stroke-width="1"/>
+<!-- All ten parcels are game objects drawn by the renderer. -->
+<path d="M0 621q225-21 450 0v179H0Z" fill="#fff6e5"/>
+</svg>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#c8222c" />
+    <meta name="description" content="抓住偷禮物的麋鹿惠惠！瞄準套索、連點拔河，成功捕獲三次就能守護聖誕禮物。手機直式小遊戲。" />
+    <title>抓住麋鹿惠惠！｜聖誕禮物保衛戰</title>
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-gift" viewBox="0 0 32 32"><path d="M5 15h22v14H5zM3 10h26v6H3z" fill="currentColor"/><path d="M16 10v19M16 10C3 10 6 0 12 5l4 5Zm0 0C29 10 26 0 20 5l-4 5Z" fill="none" stroke="var(--icon-detail,#f3d79c)" stroke-width="2.4"/></symbol>
+      <symbol id="i-rope" viewBox="0 0 48 48"><ellipse cx="27" cy="17" rx="16" ry="10" transform="rotate(-30 27 17)" fill="none" stroke="currentColor" stroke-width="4"/><path d="M14 24C31 40 3 31 10 43M13 24l-3 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="m37 33 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="currentColor"/></symbol>
+      <symbol id="i-sound" viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5Z" fill="currentColor"/><path d="M15 8q5 4 0 8m3-11q8 7 0 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5L6 21l1-6.5-5-5 7-1Z" fill="currentColor"/></symbol>
+    </svg>
+    <main id="game" class="game" data-state="intro" aria-label="抓住麋鹿惠惠遊戲">
+      <img class="room" src="assets/room.webp" alt="溫暖的聖誕客廳，有壁爐、聖誕樹和禮物" draggable="false" />
+      <img class="cover-bg" src="assets/cover-bg.webp" alt="" aria-hidden="true" draggable="false" />
+      <div class="vignette"></div>
+      <canvas id="scene-bg" width="450" height="800" aria-hidden="true"></canvas>
+      <canvas id="live2d" width="450" height="800" hidden aria-label="Live2D 角色"></canvas>
+      <canvas id="scene" width="450" height="800" aria-label="惠惠角色與套索動畫"></canvas>
+      <header class="topbar">
+        <div class="brand"><span class="brand-star">★</span><span>CHRISTMAS EVE<span class="brand-small">聖誕禮物保衛戰</span></span></div>
+        <div class="top-actions">
+          <button id="sound" class="icon-button" aria-label="關閉音樂、音效與震動" aria-pressed="true"><svg><use href="#i-sound"/></svg></button>
+          <button id="pause" class="icon-button" aria-label="暫停遊戲" disabled><svg><use href="#i-pause"/></svg></button>
+        </div>
+      </header>
+      <section class="hud" aria-label="遊戲進度">
+        <div class="gift-stat"><span class="gift-icon"><svg><use href="#i-gift"/></svg></span><div><span class="stat-label">守護中的禮物</span><div class="gift-value"><b id="gifts">12</b><span> / 12</span></div><div class="gift-track"><i id="gift-fill"></i></div></div></div>
+        <div class="capture-stat"><span class="stat-label">成功捕獲 <b id="captures">0 / 3</b></span><div class="stamps" id="stamps"><span>1</span><span>2</span><span>3</span></div></div>
+      </section>
+      <section id="intro-title" class="intro-title"><span class="eyebrow">今年的禮物，一個都不能少。</span><h1>抓住<span>麋鹿惠惠<span class="title-bang">！</span></span></h1><div class="title-line"><i></i><span>A MERRY LITTLE CHASE</span><i></i></div></section>
+      <div id="play-banner" class="play-banner" hidden><span id="phase-tag">ROUND 01</span><h2 id="phase-title">瞄準惠惠，拋出繩索！</h2><div class="timer"><span>◷</span> <b id="timer">0</b><span>秒</span></div></div>
+      <div id="speech" class="speech">禮物？我就借一下嘛 ♡</div>
+      <button id="playfield" class="playfield" aria-label="按住並向上滑動拋出繩索，套中後連點拔河" tabindex="-1" disabled></button>
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+      <section class="control-panel">
+        <div class="panel-notch"><svg><use href="#i-star"/></svg></div>
+        <div id="intro-controls">
+          <div class="how-to"><div><span class="step-icon">1</span><b>甩出套索</b><small>向上滑動，拋出繩索</small></div><span class="step-arrow">›</span><div><span class="step-icon">2</span><b>連點拔河</b><small>手速就是你的力氣</small></div><span class="step-arrow">›</span><div><span class="step-icon">3</span><b>捕獲三次</b><small>把禮物留下來！</small></div></div>
+          <button id="start" class="primary"><svg><use href="#i-rope"/></svg><span>開始守護禮物</span><span class="button-arrow">→</span></button>
+          <p class="microcopy">不限時間的聖誕追逐戰 <span>✦</span> 滑動就能玩</p>
+        </div>
+        <div id="play-controls" hidden>
+          <div id="aim-info" class="aim-info"><span class="action-label">SWIPE TO LASSO</span><p>按住向上滑動，把套索拋向惠惠</p></div>
+          <div id="tug-info" class="tug-info" hidden><div class="tug-labels"><b>你 <span id="tap-count">0 連點</span></b><span>惠惠</span></div><div id="power-meter" class="power-meter" role="progressbar" aria-label="拔河力氣" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><div id="power-fill"></div><span class="power-mid"></span><i id="power-knot">◆</i></div><div class="tug-hint">拉滿就能抓住她！<span id="tug-time">8.0 秒</span></div></div>
+          <button id="action" class="primary action"><svg><use href="#i-rope"/></svg><span id="action-text">向上滑動拋索</span><span id="action-key" class="key-hint">SWIPE</span></button>
+          <p id="play-tip" class="microcopy">抓準時機，別讓她把禮物帶走了！</p>
+        </div>
+      </section>
+      <footer class="game-footer"><span>✦ MEGUMIN'S CHRISTMAS ✦</span><button id="help" aria-label="查看玩法說明">玩法說明</button></footer>
+      <div id="modal" class="modal" hidden>
+        <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <button id="modal-hide" class="modal-hide" type="button" aria-label="隱藏結算框，查看完整插圖" hidden>✕</button>
+          <span id="modal-eyebrow" class="eyebrow">A LITTLE CHRISTMAS MIRACLE</span>
+          <div id="modal-emblem" class="modal-emblem">✦</div><h2 id="modal-title">聖誕禮物保住了！</h2><p id="modal-copy"></p><div id="modal-guide" class="modal-guide" hidden><img src="assets/how-to-play.webp" alt="遊戲玩法說明圖：惠惠偷禮物，瞄準拋索套住她，再連點拔河，成功捕獲三次獲勝。" width="1200" height="1600" loading="lazy" draggable="false" /><span class="guide-hint">點圖片可放大</span></div><div id="result-stats" class="result-stats" hidden></div><div id="result-treasures" class="result-treasures" hidden></div>
+          <button id="modal-main" class="primary">再玩一次 <span>→</span></button><button id="modal-secondary" class="text-button">回到首頁</button>
+        </section>
+        <button id="modal-show" class="modal-show" type="button" hidden>顯示結算</button>
+      </div>
+      <div id="loading" class="loading"><span>★</span><p>惠惠正在偷偷靠近禮物…</p></div>
+    </main>
+    <aside class="desktop-note"><span>✧</span> 為你的聖誕，留下一點小驚喜 <span>✧</span></aside>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

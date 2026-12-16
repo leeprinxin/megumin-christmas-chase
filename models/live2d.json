@@ -1,0 +1,17 @@
+{
+  "enabled": false,
+  "model": "./models/huihui/huihui.model3.json",
+  "core": "./vendor/live2dcubismcore.min.js",
+  "pixi": "./vendor/pixi.min.js",
+  "display": "./vendor/cubism4.min.js",
+  "scale": 0.36,
+  "targetWidth": 262,
+  "parameters": {
+    "angleX": "ParamAngleX",
+    "angleZ": "ParamAngleZ",
+    "bodyAngleX": "ParamBodyAngleZ",
+    "eyeOpenL": "ParamEyeLOpen",
+    "eyeOpenR": "ParamEyeROpen",
+    "breath": "ParamBreath"
+  }
+}
