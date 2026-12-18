@@ -637,6 +637,7 @@ canvas {
   z-index:7
 }
 .game-footer button {
+  order:-1;
   font-size:2.3cqw;
   font-weight:900;
   background:var(--ink);
